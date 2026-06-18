@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: coffee-kiosk
+
+server:
+  port: 8080
+
+logging:
+  level:
+    com.example.security: DEBUG
